@@ -24,6 +24,7 @@ training repository
 | [1827-invalid-tweets](https://github.com/Doriane03/LeetCode/tree/master/1827-invalid-tweets) |
 | [1908-recyclable-and-low-fat-products](https://github.com/Doriane03/LeetCode/tree/master/1908-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/Doriane03/LeetCode/tree/master/1934-confirmation-rate) |
+| [2087-confirmation-rate](https://github.com/Doriane03/LeetCode/tree/master/2087-confirmation-rate) |
 ## Math
 |  |
 | ------- |
